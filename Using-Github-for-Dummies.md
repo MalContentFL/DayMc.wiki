@@ -9,5 +9,5 @@ As a few of our developers (mostly the builders) have never used Github, here is
 
 ## Getting everyone else's work
 Press **Sync** at the top right
-That's it! Launch the pack and you should ahve our updates!
-**You MUST Sync before openning Minecraft if there have been update, which there most certainly have.**
+That's it! Launch the pack and you should have our updates!  
+**You MUST Sync before opening Minecraft if there have been an update, which there most certainly has been.**

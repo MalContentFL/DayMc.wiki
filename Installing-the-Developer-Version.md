@@ -2,7 +2,7 @@
 This install will assume you have never installed this before
 
 ### Step One
-Clone the Github repository to C:\Users\*your name*\Documents\Curse\Minecraft\Instances\
+Clone the Github repository to C:\Users\\*your name*\Documents\Curse\Minecraft\Instances\
 There should now be a folder called DayMc in \Instances.
 
 ### Step Two

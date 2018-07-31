@@ -12,6 +12,10 @@ Go over to the Twitch App and download the pack.
 The world is scattered with torn towns, looming cities, and standalone structures courtesy of our amazing build team.
 In these towns a single point of interest, such as a factory or hospital spawns. These buildings are much harder than normal buildings, but have lots of loot and an NPC to trade and quest with.
 
+### Environment
+Besides lots of combat and progression, this pack aims to grab the player's attention with improved aesthetics.
+A few mods include Dynamic Trees, Stellar Skies, Weather2, Hardcore Darkness, and Better Foliage. Crispy clouds and stellar skyboxes really grab your attention.
+
 ### Mobs
 No world is safe from hostilities. These mobs are unforgiving and ever-evolving. Never go out at night.
 Creeper jockeys, armed raiders, and swarming zombies are the least of your worries in the world of DayMc.

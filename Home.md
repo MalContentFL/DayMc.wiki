@@ -8,7 +8,7 @@ If you have issues with this wiki or the pack, please submit an issue on our iss
 ### Getting Started
 Go over to the Twitch App and download the pack.
 
-### Locations
+### [Location](https://github.com/MalContentFL/DayMc/wiki/Locations)
 The world is scattered with torn towns, looming cities, and standalone structures courtesy of our amazing build team.
 In these towns a single point of interest, such as a factory or hospital spawns. These buildings are much harder than normal buildings, but have lots of loot and an NPC to trade and quest with.
 
